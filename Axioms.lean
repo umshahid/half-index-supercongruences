@@ -1,0 +1,33 @@
+import HalfIndex
+
+#print axioms oeis_A364173
+#print axioms oeis_A364173_values
+#print axioms oeis_A364174
+#print axioms oeis_A364174_values
+#print axioms oeis_A364176
+#print axioms oeis_A364176_values
+#print axioms oeis_A364177
+#print axioms oeis_A364177_values
+#print axioms oeis_A364178
+#print axioms oeis_A364178_values
+#print axioms oeis_A364179
+#print axioms oeis_A364179_values
+#print axioms oeis_A364180
+#print axioms oeis_A364180_values
+#print axioms oeis_A364181
+#print axioms oeis_A364181_values
+#print axioms oeis_A364182
+#print axioms oeis_A364182_values
+#print axioms oeis_A364183
+#print axioms oeis_A364183_values
+#print axioms oeis_A364184
+#print axioms oeis_A364184_values
+#print axioms half_index_A295460
+#print axioms half_index_A295460_value
+#print axioms half_index_A295465
+#print axioms half_index_A295465_value
+#print axioms half_index_A295468
+#print axioms half_index_A295468_value
+#print axioms half_index_supercongruence
+#print axioms half_index_integral
+#print axioms half_index_main

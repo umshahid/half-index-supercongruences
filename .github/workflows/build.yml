@@ -1,0 +1,40 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: HalfIndex.lean is the concatenation of src/parts
+        shell: bash
+        run: |
+          for p in 00_header 10_core_a 11_core_b 12_core_c 13_helpers 20_general_tower \
+              30_general_gamma 40_general_integrality 50_main 60_instances; do
+            cat "src/parts/$p.lean"
+          done | diff - HalfIndex.lean
+
+      - name: No sorry, admit, native_decide or added axiom
+        shell: bash
+        run: |
+          if grep -n -E '\b(sorry|admit|native_decide)\b|^[[:space:]]*axiom ' HalfIndex.lean; then
+            exit 1
+          fi
+
+      - name: Build with Lean and Mathlib
+        uses: leanprover/lean-action@v1
+
+      - name: Axiom report
+        shell: bash
+        run: |
+          lake env lean Axioms.lean | tee axioms.out
+          test "$(wc -l < axioms.out)" -eq 31
+          if grep -v -F 'depends on axioms: [propext, Classical.choice, Quot.sound]' axioms.out; then
+            exit 1
+          fi
+          diff axioms.out axioms.log

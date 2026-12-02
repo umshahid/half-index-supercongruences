@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Half-index factorial ratios: a general supercongruence and integrality criterion in Lean 4"
+abstract: >-
+  A Lean 4 (Mathlib) proof of the p^(3r) supercongruence for half-index values of balanced
+  factorial ratios and of a finite integrality criterion, with fourteen instances including
+  the eleven half-index entries of OEIS A364172-A364184. The proofs are machine-checked.
+  AI-assisted (Claude, Anthropic).
+authors:
+  - family-names: Shahid
+    given-names: Umar
+date-released: 2026-12-01
+url: "https://github.com/umshahid/half-index-supercongruences"
+repository-code: "https://github.com/umshahid/half-index-supercongruences"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - supercongruence
+  - factorial ratio
+  - OEIS
